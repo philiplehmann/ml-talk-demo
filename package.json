@@ -17,7 +17,7 @@
     "@types/stats.js": "0.17.4",
     "reveal.js": "6.0.2",
     "stats.js": "0.17.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "scripts": {
     "dev": "bun --watch --hot --port 5000 index.html",
